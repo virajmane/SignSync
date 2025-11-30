@@ -1,0 +1,4 @@
+opencv-python
+edge-impulse-linux
+pyttsx3
+numpy
